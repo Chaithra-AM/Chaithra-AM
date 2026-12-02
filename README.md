@@ -3,4 +3,5 @@ I'm a beginner developer, currently learning HTML and CSS.
 
 - 🌱 Learning: HTML, CSS
 - 🛠️ Building: my portfolio website
-- 📫 Contact: your-email@example.com
+- 📫 Contact: cm000613@gmail.com
+- 
